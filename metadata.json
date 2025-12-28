@@ -1,0 +1,7 @@
+{
+  "name": "Soil Microbiome AI",
+  "description": "A sophisticated AI-driven platform for predicting soil microbial diversity and biological health (SBHI) based on physicochemical and climatic parameters, without the need for expensive DNA sequencing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
